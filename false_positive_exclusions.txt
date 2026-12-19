@@ -1,3 +1,4 @@
+APClips
 Airliners
 AniWorld
 Apple Developer
@@ -6,13 +7,14 @@ Archive.org
 Championat
 Chatujme.cz
 Codolio
+DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
 Hashnode
-Houzz
 Hubski
 Instapaper
+Kongregate
 Linktree
 Memrise
 Minecraft
@@ -28,7 +30,6 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
 Velomania
 Vero
@@ -44,3 +45,4 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
+xHamster
