@@ -10,14 +10,13 @@ Codolio
 DeviantArt
 Discord.bio
 GaiaOnline
-GeeksforGeeks
 Hashnode
 Hubski
 Instapaper
 Kongregate
 Linktree
+LushStories
 Memrise
-Minecraft
 ObservableHQ
 Odysee
 PCGamer
@@ -30,8 +29,8 @@ Scribd
 Shelf
 SlideShare
 Spotify
-Trakt
 TryHackMe
+Velog
 Velomania
 Vero
 Wikipedia
