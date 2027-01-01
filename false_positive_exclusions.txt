@@ -1,10 +1,11 @@
 APClips
 Airliners
 AniWorld
+Anilist
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
+Audiojungle
 Championat
 Chatujme.cz
 Codecademy
@@ -12,7 +13,6 @@ Codolio
 DMOJ
 DeviantArt
 Discord.bio
-F3.cool
 GaiaOnline
 GeeksforGeeks
 Hashnode
@@ -36,6 +36,7 @@ Spotify
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
